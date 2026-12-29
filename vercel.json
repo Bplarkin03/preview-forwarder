@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "https://digital-forge-previews.apps.grok.bot/$1" }
+  ]
+}
